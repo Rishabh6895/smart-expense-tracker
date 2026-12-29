@@ -36,7 +36,7 @@ else:
 
 
 # Display report
-print("\n========== MONTHLY REPORT ==========")
+print("\n========== EXPENSE REPORT ==========")
 
 print(f"Name: {name}")
 print(f"Monthly Budget: ₹{budget:.2f}")
