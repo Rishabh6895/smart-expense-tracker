@@ -36,7 +36,11 @@ else:
 
 
 # Display report
+<<<<<<< HEAD
 print("\n========== EXPENSE REPORT ==========")
+=======
+print("\n========== FINANCIAL REPORT ==========")
+>>>>>>> practice/developer-b
 
 print(f"Name: {name}")
 print(f"Monthly Budget: ₹{budget:.2f}")
