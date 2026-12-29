@@ -20,6 +20,21 @@ average_daily_spending = total_expenses / 30
 
 budget_utilization = (total_expenses / budget) * 100
 
+# Budget status
+
+if budget_utilization >= 100:
+    status = "Budget exceeded or exhausted"
+
+elif budget_utilization >= 80:
+    status = "Warning: High spending"
+
+elif budget_utilization >= 50:
+    status = "Moderate spending"
+
+else:
+    status = "Safe spending"
+
+
 # Display report
 print("\n========== MONTHLY REPORT ==========")
 
@@ -35,5 +50,6 @@ print(f"\nTotal Expenses: ₹{total_expenses:.2f}")
 print(f"Remaining Budget: ₹{remaining_budget:.2f}")
 print(f"Average Daily Spending: ₹{average_daily_spending:.2f}")
 print(f"Budget Utilization: {budget_utilization:.2f}%")
+print(f"Budget Status: {status}")
 
 print("====================================")
